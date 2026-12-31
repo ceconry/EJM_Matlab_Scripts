@@ -1,0 +1,20 @@
+# --- Windows / system files ---
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# --- LibreOffice lock files (contain user name / host / path — never commit) ---
+*.ods#
+*.xlsx~
+*.xls~
+*.tmp
+
+# --- Keep the repo code-only (raw data, images, outputs) ---
+*.csv
+*.mat
+*.jpg
+*.jpeg
+*.png
+
+# --- Anything that's not my matlab scripts (there were some hidden python scripts) ---
+*.py
